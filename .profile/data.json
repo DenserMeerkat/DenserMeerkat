@@ -1,0 +1,584 @@
+{
+ "key": "7f38b2f9",
+ "stars": 462,
+ "contributions": 603,
+ "repos": 32,
+ "followers": 58,
+ "languages": [
+  [
+   "Kotlin",
+   4234671
+  ],
+  [
+   "TypeScript",
+   1574417
+  ],
+  [
+   "Dart",
+   1026127
+  ],
+  [
+   "CSS",
+   75425
+  ],
+  [
+   "JavaScript",
+   64413
+  ],
+  [
+   "C++",
+   42062
+  ],
+  [
+   "HTML",
+   35864
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 5,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 25,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 20
+ },
+ "pins": [
+  {
+   "name": "June",
+   "url": "https://github.com/DenserMeerkat/June",
+   "text": "📖 An open-source multimedia journal for expressive, private journaling, with 100% data ownership.",
+   "fork": false,
+   "stars": 377,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-application",
+    "jetpack-compose",
+    "journal",
+    "journal-app",
+    "koin",
+    "material-expressive",
+    "pixel",
+    "application",
+    "maplibre"
+   ]
+  },
+  {
+   "name": "hyphen",
+   "url": "https://github.com/DenserMeerkat/hyphen",
+   "text": "⌨️ WYSIWYG markdown editor library for Compose Multiplatform. Live formatting, keyboard shortcuts, clipboard, and undo/redo history.",
+   "fork": false,
+   "stars": 70,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "compose-multiplatform",
+    "desktop",
+    "jetpack-compose",
+    "kmp",
+    "kotlin",
+    "kotlin-multiplatform",
+    "markdown",
+    "markdown-editor",
+    "rich-text-editor"
+   ]
+  },
+  {
+   "name": "apidash",
+   "url": "https://github.com/foss42/apidash",
+   "text": "API Dash is a beautiful AI-powered open-source cross-platform (Desktop & Mobile) API Client built using Flutter which can help you easily create & customize your HTTP & GraphQL API requests, visually inspect responses and generate API integration code. A lightweight alternative to postman/insomnia.",
+   "fork": false,
+   "stars": 3049,
+   "language": "Dart",
+   "topics": [
+    "api",
+    "api-client",
+    "flutter",
+    "dart",
+    "http-client",
+    "http-requests",
+    "developer-tools",
+    "flutter-apps",
+    "flutter-desktop",
+    "postman"
+   ]
+  },
+  {
+   "name": "aunccarmy",
+   "url": "https://github.com/aunccarmy-admin/aunccarmy",
+   "text": "Modern web platform for Anna University NCC Army Wing built with Next.js, TypeScript, and Supabase for showcasing cadet activities and organizational updates",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "anna-university",
+    "cloduinary",
+    "ncc",
+    "nextjs",
+    "react",
+    "ssg",
+    "supabase",
+    "tailwindcss",
+    "typescript",
+    "vercel"
+   ]
+  },
+  {
+   "name": "signolingo-frontend",
+   "url": "https://github.com/DenserMeerkat/signolingo-frontend",
+   "text": "An American Sign Language (ASL) character learning application inspired by Duolingo. Similar to Duolingo, users can progress through lessons, earn points, and track their learning journey.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "ticket-flick",
+   "url": "https://github.com/DenserMeerkat/ticket-flick",
+   "text": "A web-based application simulating the user flow of booking movies. (frontend only)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "nextjs",
+    "nextjs13",
+    "shadcn-ui",
+    "tailwind",
+    "typescript"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "June",
+   "url": "https://github.com/DenserMeerkat/June",
+   "text": "📖 An open-source multimedia journal for expressive, private journaling, with 100% data ownership.",
+   "fork": false,
+   "stars": 377,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-application",
+    "jetpack-compose",
+    "journal",
+    "journal-app",
+    "koin",
+    "material-expressive",
+    "pixel",
+    "application",
+    "maplibre"
+   ]
+  },
+  {
+   "name": "hyphen",
+   "url": "https://github.com/DenserMeerkat/hyphen",
+   "text": "⌨️ WYSIWYG markdown editor library for Compose Multiplatform. Live formatting, keyboard shortcuts, clipboard, and undo/redo history.",
+   "fork": false,
+   "stars": 70,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "compose-multiplatform",
+    "desktop",
+    "jetpack-compose",
+    "kmp",
+    "kotlin",
+    "kotlin-multiplatform",
+    "markdown",
+    "markdown-editor",
+    "rich-text-editor"
+   ]
+  },
+  {
+   "name": "ncc-next-app",
+   "url": "https://github.com/DenserMeerkat/ncc-next-app",
+   "text": "The official NCC Army Wing website of Anna University.",
+   "fork": false,
+   "stars": 6,
+   "language": "TypeScript",
+   "topics": [
+    "anna-university",
+    "markdown",
+    "ncc",
+    "nextjs"
+   ]
+  },
+  {
+   "name": "hitch-handler",
+   "url": "https://github.com/DenserMeerkat/hitch-handler",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "apidash",
+   "url": "https://github.com/DenserMeerkat/apidash",
+   "text": "API Dash is a beautiful open-source cross-platform API Client built using Flutter which can help you easily create & customize your API requests, visually inspect responses and generate API integration code. A lightweight alternative to postman/insomnia.",
+   "fork": true,
+   "stars": 2,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "timecraft-frontend",
+   "url": "https://github.com/DenserMeerkat/timecraft-frontend",
+   "text": "Effortlessly craft timetables for your educational institution. Simply input faculties, courses, and student groups to generate optimized timetables that adhere to predefined constraints.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "moviesage",
+   "url": "https://github.com/DenserMeerkat/moviesage",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "inventory_app",
+   "url": "https://github.com/DenserMeerkat/inventory_app",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "os_file",
+   "url": "https://github.com/DenserMeerkat/os_file",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "DenserMeerkat",
+   "url": "https://github.com/DenserMeerkat/DenserMeerkat",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Emoji",
+   "url": "https://github.com/DenserMeerkat/Emoji",
+   "text": "A library to add Emoji support to your Android / iOS / JVM Application",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "fr-frontend-next",
+   "url": "https://github.com/DenserMeerkat/fr-frontend-next",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "fr-presentation",
+   "url": "https://github.com/DenserMeerkat/fr-presentation",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "tanstack-shadcn-template",
+   "url": "https://github.com/DenserMeerkat/tanstack-shadcn-template",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "aunccarmy",
+   "url": "https://github.com/DenserMeerkat/aunccarmy",
+   "text": "Modern web platform for Anna University NCC Army Wing built with Next.js, TypeScript, and Supabase for showcasing cadet activities and organizational updates",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "signgen-app",
+   "url": "https://github.com/DenserMeerkat/signgen-app",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "to-do",
+   "url": "https://github.com/DenserMeerkat/to-do",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "websitica-24-round-2",
+   "url": "https://github.com/DenserMeerkat/websitica-24-round-2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "websitica-24-round-1",
+   "url": "https://github.com/DenserMeerkat/websitica-24-round-1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "next-tail-template",
+   "url": "https://github.com/DenserMeerkat/next-tail-template",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "multi_trigger_autocomplete_plus",
+   "url": "https://github.com/DenserMeerkat/multi_trigger_autocomplete_plus",
+   "text": "A flutter widget to add trigger based autocomplete functionality to your app.",
+   "fork": true,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "swift-wallet-backend",
+   "url": "https://github.com/DenserMeerkat/swift-wallet-backend",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "swift-wallet",
+   "url": "https://github.com/DenserMeerkat/swift-wallet",
+   "text": "A comprehensive Expense Tracker application that efficiently manages user accounts, wallets, and transactions, providing robust authentication, dynamic wallet management, and real-time transaction tracking for seamless financial management.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "lottie-animation",
+    "nextjs",
+    "tailwind",
+    "wallet"
+   ]
+  },
+  {
+   "name": "acme-solutions",
+   "url": "https://github.com/DenserMeerkat/acme-solutions",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "signolingo-frontend",
+   "url": "https://github.com/DenserMeerkat/signolingo-frontend",
+   "text": "An American Sign Language (ASL) character learning application inspired by Duolingo. Similar to Duolingo, users can progress through lessons, earn points, and track their learning journey.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Daksh-Soc-2024",
+   "url": "https://github.com/DenserMeerkat/Daksh-Soc-2024",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "remitbee-hackathon-2023",
+   "url": "https://github.com/DenserMeerkat/remitbee-hackathon-2023",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "websitica",
+   "url": "https://github.com/DenserMeerkat/websitica",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "ui",
+   "url": "https://github.com/DenserMeerkat/ui",
+   "text": "Beautifully designed components built with Radix UI and Tailwind CSS.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "ticket-flick",
+   "url": "https://github.com/DenserMeerkat/ticket-flick",
+   "text": "A web-based application simulating the user flow of booking movies. (frontend only)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "nextjs",
+    "nextjs13",
+    "shadcn-ui",
+    "tailwind",
+    "typescript"
+   ]
+  },
+  {
+   "name": "hitch_handler_v2",
+   "url": "https://github.com/DenserMeerkat/hitch_handler_v2",
+   "text": "An issue reporting app designed to address issues faced by students with the college administration. It serves as a platform for students to report their concerns, ensuring that each issue is thoroughly addressed and resolved.",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "taskwarrior-flutter",
+   "url": "https://github.com/DenserMeerkat/taskwarrior-flutter",
+   "text": "This is the repo of mobile app of taskwarrior",
+   "fork": true,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  }
+ ]
+}
