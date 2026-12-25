@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "login": "DenserMeerkat",
+  "seed": "#26323E",
+  "seedFromAvatar": true,
+  "scheme": "fidelity",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "wave",
+    "stats",
+    "projects",
+    "socials",
+    "streak",
+    "about",
+    "stack",
+    "buttons"
+  ],
+  "hidden": [
+    "streak",
+    "about",
+    "buttons",
+    "socials",
+    "stack"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "",
+    "subtitle": "Trying to Feel Alive",
+    "typing": false,
+    "avatarShape": "cookie",
+    "chips": [
+      {
+        "icon": "android",
+        "label": "Android"
+      },
+      {
+        "icon": "music_note_2",
+        "label": "Music"
+      },
+      {
+        "icon": "stadia_controller",
+        "label": "Gaming"
+      }
+    ]
+  },
+  "about": {
+    "title": "",
+    "items": []
+  },
+  "stack": {
+    "title": "",
+    "groups": []
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "June",
+      "hyphen"
+    ],
+    "overrides": {
+      "June": {
+        "icon": "book_ribbon",
+        "shape": "gem"
+      },
+      "hyphen": {
+        "icon": "brand:kotlin",
+        "shape": "gem"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": ""
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "",
+    "current": "",
+    "longest": "",
+    "days": ""
+  },
+  "socials": {
+    "items": [],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true,
+    "shape": "gem"
+  },
+  "buttons": {
+    "items": []
+  }
+}
