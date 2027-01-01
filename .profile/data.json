@@ -1,5 +1,5 @@
 {
- "key": "6d125563",
+ "key": "ea53c266",
  "stars": 468,
  "contributions": 612,
  "repos": 32,
@@ -193,7 +193,7 @@
    "url": "https://github.com/foss42/apidash",
    "text": "API Dash is a beautiful AI-powered open-source cross-platform (Desktop & Mobile) API Client built using Flutter which can help you easily create & customize your HTTP & GraphQL API requests, visually inspect responses and generate API integration code. A lightweight alternative to postman/insomnia.",
    "fork": false,
-   "stars": 3065,
+   "stars": 3068,
    "language": "Dart",
    "topics": [
     "api",
